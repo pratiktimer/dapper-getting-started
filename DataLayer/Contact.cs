@@ -1,4 +1,6 @@
-﻿using System.Net;
+﻿using Dapper.Contrib.Extensions;
+using System;
+using System.Collections.Generic;
 
 namespace DataLayer
 {
@@ -11,10 +13,10 @@ namespace DataLayer
         public string Company { get; set; }
         public string Title { get; set; }
 
-        //[Computed]
+        [Computed]
         public bool IsNew => this.Id == default(int);
 
-        //[Write(false)]
+        [Write(false)]
         public List<Address> Addresses { get; } = new List<Address>();
     }
 }

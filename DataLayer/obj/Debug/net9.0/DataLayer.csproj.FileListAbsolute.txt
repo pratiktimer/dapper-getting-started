@@ -10,3 +10,4 @@ C:\Users\pbana\Desktop\ContactsDB\DataLayer\obj\Debug\net9.0\refint\DataLayer.dl
 C:\Users\pbana\Desktop\ContactsDB\DataLayer\obj\Debug\net9.0\DataLayer.pdb
 C:\Users\pbana\Desktop\ContactsDB\DataLayer\obj\Debug\net9.0\ref\DataLayer.dll
 C:\Users\pbana\Desktop\ContactsDB\DataLayer\obj\Debug\net9.0\DataLayer.csproj.AssemblyReference.cache
+C:\Users\pbana\Desktop\ContactsDB\DataLayer\obj\Debug\net9.0\DataLayer.sourcelink.json
